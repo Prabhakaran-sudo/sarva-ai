@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Government Schemes Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Playfair+Display:wght@600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="{{ url_for('static', filename='img/tn-emblem.svg') }}" alt="Tamil Nadu Government emblem"><span class="mod">Government Schemes Portal</span></div>
+  <nav><a href="#sectors">Sectors</a><a href="#schemes">Schemes</a><a href="#assistant">Assistant</a></nav>
+</header>
+<main>
+  <section class="hero" id="hero"><div class="stage">
+    <div class="copy">
+      <h1 class="words">Find the government schemes you qualify for</h1>
+      <p class="words">Search schemes, check eligibility, see required documents and apply with guidance from our AI assistant.</p>
+      <form id="searchForm"><input id="q" placeholder="e.g. scholarship for girl students" aria-label="Search schemes"><button class="btn">Search</button></form>
+    </div>
+    <div id="bot" role="img" aria-label="3D robot assistant waving"><img src="{{ url_for('static', filename='img/chatbot-3d.svg') }}" alt=""></div>
+    <span class="cue">Scroll to reveal</span>
+  </div></section>
+  <section id="sectors"><h2 class="mod">Sectors</h2><div id="sectorGrid" class="grid"></div></section>
+  <section id="schemes"><h2 class="mod">Schemes</h2><div id="schemeList" class="grid"></div></section>
+  <section id="assistant">
+    <h2 class="mod">Ask the scheme assistant</h2>
+    <div class="chat"><div id="chatLog"><div class="msg bot">Hello! Ask me about schemes, eligibility, documents or how to apply.</div></div>
+      <form id="chatForm"><input id="chatIn" placeholder="Type your question…" autocomplete="off" aria-label="Your question"><button class="btn">Send</button></form></div>
+  </section>
+</main>
+<footer><small>Scheme details are sample data for development. Verify every detail on the official website before applying.</small></footer>
+<aside id="drawer" class="drawer" hidden><button id="closeDrawer" class="btn">Close</button><div id="drawerBody"></div></aside>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="{{ url_for('static', filename='js/fx.js') }}"></script>
+</body>
+</html>

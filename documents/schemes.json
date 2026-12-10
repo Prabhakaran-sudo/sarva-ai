@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN",
+    "sector": "Agriculture",
+    "level": "Central",
+    "free": true,
+    "fee": 0,
+    "summary": "Income support of Rs 6,000 per year, paid in three instalments, to eligible landholding farmer families.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "farmer"
+          ],
+          "label": "Applicant must be a farmer"
+        },
+        {
+          "field": "land_owned",
+          "op": "eq",
+          "value": "yes",
+          "label": "Family must own cultivable land"
+        }
+      ],
+      "notes": [
+        "Exclusion categories (for example income-tax payers and institutional landholders) are checked by the department."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "land_owned",
+        "label": "Own cultivable land?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar card"
+      },
+      {
+        "id": "land",
+        "name": "Land ownership record"
+      },
+      {
+        "id": "bank",
+        "name": "Bank passbook"
+      }
+    ],
+    "steps": [
+      "Keep your Aadhaar, land record and bank passbook ready.",
+      "Register on the official PM-KISAN portal or through a Common Service Centre.",
+      "Complete e-KYC and track your status on the portal."
+    ],
+    "apply_url": "https://pmkisan.gov.in/",
+    "submission_env": "SUBMIT_URL_PM_KISAN"
+  },
+  {
+    "id": "pudhumai-penn",
+    "name": "Pudhumai Penn (Higher Education Assurance Scheme)",
+    "sector": "Education",
+    "level": "Tamil Nadu",
+    "free": true,
+    "fee": 0,
+    "summary": "Monthly assistance of Rs 1,000 for girl students from Tamil Nadu government schools who go on to higher education.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "gender",
+          "op": "eq",
+          "value": "female",
+          "label": "Applicant must be a girl student"
+        },
+        {
+          "field": "state",
+          "op": "eq",
+          "value": "Tamil Nadu",
+          "label": "Resident of Tamil Nadu"
+        },
+        {
+          "field": "studied_govt_school",
+          "op": "eq",
+          "value": "yes",
+          "label": "Studied in a government school (Classes 6-12)"
+        }
+      ],
+      "notes": [
+        "Course and institution eligibility is verified by the department."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "studied_govt_school",
+        "label": "Studied Classes 6-12 in a government school?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar card"
+      },
+      {
+        "id": "school",
+        "name": "School study certificate"
+      },
+      {
+        "id": "bonafide",
+        "name": "College bonafide certificate"
+      },
+      {
+        "id": "bank",
+        "name": "Bank passbook"
+      }
+    ],
+    "steps": [
+      "Collect the documents listed above.",
+      "Apply through your college / the official Tamil Nadu Government channel.",
+      "Track the status with your institution."
+    ],
+    "apply_url": "https://www.tn.gov.in/",
+    "submission_env": "SUBMIT_URL_PUDHUMAI_PENN"
+  },
+  {
+    "id": "magalir-urimai",
+    "name": "Kalaignar Magalir Urimai Thogai",
+    "sector": "Women Welfare",
+    "level": "Tamil Nadu",
+    "free": true,
+    "fee": 0,
+    "summary": "Monthly assistance of Rs 1,000 for eligible women heads of families in Tamil Nadu.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "gender",
+          "op": "eq",
+          "value": "female",
+          "label": "Applicant must be a woman"
+        },
+        {
+          "field": "state",
+          "op": "eq",
+          "value": "Tamil Nadu",
+          "label": "Resident of Tamil Nadu"
+        },
+        {
+          "field": "family_head",
+          "op": "eq",
+          "value": "yes",
+          "label": "Head of the family"
+        },
+        {
+          "field": "income",
+          "op": "lte",
+          "value": 250000,
+          "label": "Annual family income up to Rs 2,50,000"
+        }
+      ],
+      "notes": [
+        "Other exclusions are verified by the department."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "family_head",
+        "label": "Head of the family?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "ration",
+        "name": "Ration card"
+      },
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar card"
+      },
+      {
+        "id": "bank",
+        "name": "Bank passbook"
+      }
+    ],
+    "steps": [
+      "Keep the documents ready.",
+      "Apply through the official Tamil Nadu Government process.",
+      "Track your application status."
+    ],
+    "apply_url": "https://www.tn.gov.in/",
+    "submission_env": "SUBMIT_URL_MAGALIR_URIMAI"
+  },
+  {
+    "id": "naan-mudhalvan",
+    "name": "Naan Mudhalvan",
+    "sector": "Skills & Employment",
+    "level": "Tamil Nadu",
+    "free": true,
+    "fee": 0,
+    "summary": "Free skill-development and career-readiness programme for students and youth in Tamil Nadu.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "state",
+          "op": "eq",
+          "value": "Tamil Nadu",
+          "label": "Resident of Tamil Nadu"
+        },
+        {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "student",
+            "unemployed"
+          ],
+          "label": "Student or job seeker"
+        }
+      ],
+      "notes": [
+        "Course-specific criteria apply."
+      ]
+    },
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar card"
+      },
+      {
+        "id": "education",
+        "name": "Latest education certificate"
+      }
+    ],
+    "steps": [
+      "Create a profile on the Naan Mudhalvan portal.",
+      "Choose a course and enrol.",
+      "Complete the course and assessments."
+    ],
+    "apply_url": "https://www.naanmudhalvan.tn.gov.in/",
+    "submission_env": "SUBMIT_URL_NAAN_MUDHALVAN"
+  },
+  {
+    "id": "pmjjby",
+    "name": "PM Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "sector": "Insurance & Social Security",
+    "level": "Central",
+    "free": false,
+    "fee": 436,
+    "summary": "Renewable one-year life insurance cover of Rs 2 lakh for bank account holders aged 18-50. Annual premium Rs 436 (verify current fee).",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            50
+          ],
+          "label": "Age between 18 and 50 years"
+        },
+        {
+          "field": "bank_account",
+          "op": "eq",
+          "value": "yes",
+          "label": "Holds a savings bank account"
+        }
+      ],
+      "notes": [
+        "Enrolment is through your bank; auto-debit consent is required."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "bank_account",
+        "label": "Have a savings bank account?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar card"
+      },
+      {
+        "id": "bank",
+        "name": "Savings bank account details"
+      }
+    ],
+    "steps": [
+      "Visit your bank branch or net banking.",
+      "Fill the enrolment and auto-debit form.",
+      "Pay the annual premium (auto-debited from the account)."
+    ],
+    "apply_url": "https://jansuraksha.gov.in/",
+    "submission_env": null
+  },
+  {
+    "id": "pm-fasal-bima-yojana",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "sector": "Agriculture",
+    "level": "Central",
+    "free": false,
+    "fee": null,
+    "summary": "Crop insurance support for eligible farmers growing notified crops in notified areas. Premium rates and coverage depend on crop and season; confirm the current notification before enrolment.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "farmer"
+          ],
+          "label": "Applicant must be a farmer cultivating an eligible notified crop"
+        },
+        {
+          "field": "notified_crop",
+          "op": "eq",
+          "value": "yes",
+          "label": "Crop and area must be notified for the current season"
+        }
+      ],
+      "notes": [
+        "Only notified crops in notified areas are covered; the current season's notification, enrolment window, crop and insured area must be checked before applying.",
+        "Premium depends on crop, season, area and applicable notification. This portal does not calculate the premium or confirm insurance acceptance."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "notified_crop",
+        "label": "Is your crop notified for this area and season? (confirm with official notification)",
+        "type": "select",
+        "options": [
+          "yes",
+          "no",
+          "not_sure"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or other accepted identity proof"
+      },
+      {
+        "id": "land",
+        "name": "Land/tenancy or cultivation records, as applicable"
+      },
+      {
+        "id": "bank",
+        "name": "Bank account details"
+      },
+      {
+        "id": "sowing",
+        "name": "Sowing certificate or other crop details, if required"
+      }
+    ],
+    "steps": [
+      "Check whether your crop and area are notified for the current season.",
+      "Contact a participating bank, authorised channel or use the official PMFBY portal within the enrolment period.",
+      "Review the crop, insured area, premium and acknowledgement before completing enrolment."
+    ],
+    "apply_url": "https://pmfby.gov.in/",
+    "submission_env": null,
+    "source_url": "https://pmfby.gov.in/"
+  },
+  {
+    "id": "kisan-credit-card",
+    "name": "Kisan Credit Card (KCC)",
+    "sector": "Agriculture",
+    "level": "Central",
+    "free": false,
+    "fee": null,
+    "summary": "Credit facility through participating banks to help eligible farmers meet crop cultivation and related agricultural needs. Credit limits, interest and terms are decided by the lending bank under applicable rules.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "farmer"
+          ],
+          "label": "Applicant must be an eligible farmer or agricultural borrower"
+        },
+        {
+          "field": "farmer_category",
+          "op": "in",
+          "value": [
+            "owner cultivator",
+            "tenant farmer",
+            "oral lessee",
+            "sharecropper",
+            "SHG/JLG farmer"
+          ],
+          "label": "Applicant must belong to an eligible farmer / farmer-group category"
+        }
+      ],
+      "notes": [
+        "Eligible categories can include owner cultivators, tenant farmers, oral lessees, sharecroppers and eligible SHGs/JLGs, subject to bank rules and documentation.",
+        "KCC is a credit facility, not a grant. Loan sanction, limit, interest, collateral and repayment terms are determined by the lending bank; this portal does not approve loans."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "farmer_category",
+        "label": "Which eligible farming category applies?",
+        "type": "select",
+        "options": [
+          "owner cultivator",
+          "tenant farmer",
+          "oral lessee",
+          "sharecropper",
+          "SHG/JLG farmer"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Identity and address proof"
+      },
+      {
+        "id": "land",
+        "name": "Land or cultivation/tenancy records, where applicable"
+      },
+      {
+        "id": "photo",
+        "name": "Recent passport-size photograph"
+      },
+      {
+        "id": "bank",
+        "name": "Bank account details"
+      }
+    ],
+    "steps": [
+      "Contact a bank branch that offers Kisan Credit Card facilities.",
+      "Ask for the KCC application form and the document checklist for your farming activity.",
+      "Submit the application to the bank and follow up for its assessment and decision."
+    ],
+    "apply_url": "https://fasalrin.gov.in/eligibility",
+    "submission_env": null,
+    "source_url": "https://fasalrin.gov.in/eligibility"
+  },
+  {
+    "id": "nmms",
+    "name": "National Means-cum-Merit Scholarship Scheme (NMMS)",
+    "sector": "Education",
+    "level": "Central",
+    "free": true,
+    "fee": 0,
+    "summary": "Scholarship support for selected students from economically weaker sections to reduce dropouts and encourage continuation of secondary education.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "income",
+          "op": "lte",
+          "value": 350000,
+          "label": "Annual parental income must not exceed Rs 3,50,000"
+        },
+        {
+          "field": "current_class",
+          "op": "eq",
+          "value": "VIII",
+          "label": "Applicant must meet the applicable Class VIII selection-stage requirement"
+        },
+        {
+          "field": "school_type",
+          "op": "in",
+          "value": [
+            "government",
+            "government_aided",
+            "local_body"
+          ],
+          "label": "Applicant must study in an eligible government, government-aided or local-body school"
+        }
+      ],
+      "notes": [
+        "The scheme is for selected students entering Class IX after the Class VIII selection stage. Previous-class marks, state selection test, category relaxations, school type and renewal conditions apply.",
+        "The parental income ceiling is Rs 3,50,000 per year. Check the latest State/UT notification and National Scholarship Portal; passing these preliminary checks does not guarantee selection."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "current_class",
+        "label": "Current class",
+        "type": "select",
+        "options": [
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII"
+        ]
+      },
+      {
+        "name": "school_type",
+        "label": "School type",
+        "type": "select",
+        "options": [
+          "government",
+          "government_aided",
+          "local_body",
+          "private",
+          "other"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "income",
+        "name": "Income certificate"
+      },
+      {
+        "id": "school",
+        "name": "School study certificate / school details"
+      },
+      {
+        "id": "marks",
+        "name": "Previous class marksheet"
+      },
+      {
+        "id": "bank",
+        "name": "Student bank account details, as required"
+      },
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or other accepted identity proof"
+      }
+    ],
+    "steps": [
+      "Check the latest NMMS notification issued by the State/UT education department.",
+      "Confirm school, class, marks and income conditions and complete the state-level selection process.",
+      "If selected, complete the scholarship application/verification through the official National Scholarship Portal as instructed."
+    ],
+    "apply_url": "https://scholarships.gov.in/",
+    "submission_env": null,
+    "source_url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": "central-sector-scholarship",
+    "name": "Central Sector Scheme of Scholarship for College and University Students (CSSS)",
+    "sector": "Education",
+    "level": "Central",
+    "free": true,
+    "fee": 0,
+    "summary": "Merit-cum-means scholarship for eligible college and university students who have completed Class XII and meet the scheme's academic and family-income conditions.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "income",
+          "op": "lte",
+          "value": 450000,
+          "label": "Annual family income must not exceed Rs 4,50,000"
+        },
+        {
+          "field": "regular_course",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must be pursuing an eligible regular degree course"
+        },
+        {
+          "field": "class12_percentile_eligible",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must meet the prescribed Class XII merit / percentile condition"
+        }
+      ],
+      "notes": [
+        "The applicant must meet the prescribed Class XII board-examination percentile, pursue a regular course, and satisfy institution, age, non-duplication and renewal conditions in the current guidelines.",
+        "Check the current guidelines and application window on the National Scholarship Portal; eligibility is not guaranteed by the income check alone."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "regular_course",
+        "label": "Enrolled in an eligible regular degree course?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "class12_percentile_eligible",
+        "label": "Meet the required Class XII board percentile / merit cut-off?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no",
+          "not_sure"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "marks",
+        "name": "Class XII marksheet"
+      },
+      {
+        "id": "income",
+        "name": "Family income certificate, if required"
+      },
+      {
+        "id": "college",
+        "name": "College bonafide / admission certificate"
+      },
+      {
+        "id": "bank",
+        "name": "Bank account details"
+      },
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or other accepted identity proof"
+      }
+    ],
+    "steps": [
+      "Read the latest CSSS guidelines and confirm the board, percentile, course and income requirements.",
+      "Register or sign in to the National Scholarship Portal during the application window.",
+      "Submit the application and complete institute and authority verification; track status on the portal."
+    ],
+    "apply_url": "https://scholarships.gov.in/",
+    "submission_env": null,
+    "source_url": "https://scholarships.gov.in/"
+  },
+  {
+    "id": "pm-matru-vandana-yojana",
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "sector": "Women Welfare",
+    "level": "Central",
+    "free": true,
+    "fee": 0,
+    "summary": "Maternity benefit scheme providing conditional financial assistance to eligible pregnant and lactating women, subject to current scheme guidelines and registration requirements.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "gender",
+          "op": "eq",
+          "value": "female",
+          "label": "Applicant must be an eligible pregnant or lactating woman"
+        },
+        {
+          "field": "pregnant_or_lactating",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must be currently pregnant or lactating"
+        },
+        {
+          "field": "eligible_category",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must meet at least one notified PMMVY beneficiary category"
+        }
+      ],
+      "notes": [
+        "Eligible categories include specified disadvantaged groups and beneficiaries such as SC/ST women, women with disabilities, BPL/NFSA ration-card holders, eligible PM-JAY, e-Shram, MGNREGA and PM-KISAN beneficiaries, and women from families with net annual income below Rs 8 lakh. Verify the current official list.",
+        "The published benefit is Rs 5,000 for the first child in two instalments and Rs 6,000 for a second child if the child is a girl, subject to prescribed registration, health-check and immunisation conditions. Confirm current rules with the Anganwadi/health functionary."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "pregnant_or_lactating",
+        "label": "Currently pregnant or lactating?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "eligible_category",
+        "label": "Meet at least one PMMVY notified beneficiary category? (verify official list)",
+        "type": "select",
+        "options": [
+          "yes",
+          "no",
+          "not_sure"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or other accepted identity proof"
+      },
+      {
+        "id": "bank",
+        "name": "Bank or post-office account details"
+      },
+      {
+        "id": "mcp",
+        "name": "Mother and Child Protection (MCP) card / pregnancy records"
+      },
+      {
+        "id": "birth",
+        "name": "Child birth and immunisation records, where applicable"
+      }
+    ],
+    "steps": [
+      "Contact the nearest Anganwadi Centre or approved health facility to confirm eligibility.",
+      "Register and provide the documents/details requested by the authorised functionary.",
+      "Complete the prescribed health and verification steps and track the application through the official system."
+    ],
+    "apply_url": "https://pmmvy.wcd.gov.in/",
+    "submission_env": null,
+    "source_url": "https://pmmvy.wcd.gov.in/"
+  },
+  {
+    "id": "pm-ujjwala-yojana",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "sector": "Women Welfare",
+    "level": "Central",
+    "free": false,
+    "fee": null,
+    "summary": "LPG connection assistance for eligible adult women from qualifying poor or deprived households that do not already have an LPG connection, subject to current scheme rules.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "gender",
+          "op": "eq",
+          "value": "female",
+          "label": "Applicant must be a woman aged 18 years or above"
+        },
+        {
+          "field": "age",
+          "op": "gte",
+          "value": 18,
+          "label": "Applicant must be at least 18 years old"
+        },
+        {
+          "field": "no_lpg_connection",
+          "op": "eq",
+          "value": "yes",
+          "label": "The household must not already have an LPG connection"
+        }
+      ],
+      "notes": [
+        "Applicant must be an adult woman from an eligible poor/deprived household. The household must not already have an LPG connection; category and household criteria are verified by the distributor and scheme system.",
+        "Connection support, deposits, refill subsidy and any payable charges depend on current official terms. Confirm details with an authorised LPG distributor; this portal does not quote a fee."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "no_lpg_connection",
+        "label": "Does the household have no existing LPG connection?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Applicant Aadhaar or accepted identity proof"
+      },
+      {
+        "id": "ration",
+        "name": "Ration card / family composition document"
+      },
+      {
+        "id": "address",
+        "name": "Address proof, if required"
+      },
+      {
+        "id": "bank",
+        "name": "Bank account details"
+      }
+    ],
+    "steps": [
+      "Check the current eligibility conditions on the official PMUY website.",
+      "Visit an LPG distributor or use the official application route and obtain the prescribed form.",
+      "Submit identity, household and bank details for verification by the distributor."
+    ],
+    "apply_url": "https://www.pmuy.gov.in/",
+    "submission_env": null,
+    "source_url": "https://www.pmuy.gov.in/"
+  },
+  {
+    "id": "pm-kaushal-vikas-yojana",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "sector": "Skills & Employment",
+    "level": "Central",
+    "free": true,
+    "fee": 0,
+    "summary": "Skill training and certification support through approved training partners and courses. Course availability and candidate eligibility vary by training programme.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "indian_national",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must be an Indian national"
+        },
+        {
+          "field": "aadhaar_valid",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must have valid Aadhaar for the applicable enrolment process"
+        }
+      ],
+      "notes": [
+        "The candidate must also meet the eligibility criteria for the selected job role/course. Age, education, experience and batch availability vary by course and training centre.",
+        "Confirm the course and approved training centre on Skill India Digital Hub. Registration does not guarantee a seat; do not pay unauthorised agents."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "indian_national",
+        "label": "Are you an Indian national?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "aadhaar_valid",
+        "label": "Do you have a valid Aadhaar for the enrolment process?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "course_interest",
+        "label": "Have you identified an available approved PMKVY course?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no",
+          "not_sure"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or accepted identity proof"
+      },
+      {
+        "id": "education",
+        "name": "Education certificate, if required"
+      },
+      {
+        "id": "photo",
+        "name": "Recent photograph"
+      },
+      {
+        "id": "bank",
+        "name": "Bank details, if required for the course"
+      }
+    ],
+    "steps": [
+      "Find an approved training centre and currently available course through the official Skill India/PMKVY channels.",
+      "Check the course-specific eligibility and document requirements with the centre.",
+      "Register through the authorised process, attend training and complete the required assessment."
+    ],
+    "apply_url": "https://www.skillindiadigital.gov.in/",
+    "submission_env": null,
+    "source_url": "https://www.skillindiadigital.gov.in/"
+  },
+  {
+    "id": "ddu-gky",
+    "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+    "sector": "Skills & Employment",
+    "level": "Central",
+    "free": true,
+    "fee": 0,
+    "summary": "Placement-linked skill training programme for eligible rural poor youth through approved project implementing agencies.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "age",
+          "op": "between",
+          "value": [
+            15,
+            35
+          ],
+          "label": "Applicant generally must be aged 15 to 35 years"
+        },
+        {
+          "field": "rural_resident",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must be from a rural area"
+        },
+        {
+          "field": "rural_poor_household",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant's household must meet the programme's rural-poor criteria"
+        }
+      ],
+      "notes": [
+        "Age relaxations may apply to specified vulnerable groups under current guidelines.",
+        "Rural residence, household eligibility, project availability and course-specific conditions are verified by the authorised agency."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "rural_resident",
+        "label": "Are you from a rural area?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "rural_poor_household",
+        "label": "Does your household meet the programme's rural-poor eligibility criteria?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no",
+          "not_sure"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or accepted identity proof"
+      },
+      {
+        "id": "residence",
+        "name": "Rural residence / household eligibility proof, as required"
+      },
+      {
+        "id": "education",
+        "name": "Education certificate, if available"
+      },
+      {
+        "id": "photo",
+        "name": "Recent photograph"
+      }
+    ],
+    "steps": [
+      "Contact the district rural development office or an authorised DDU-GKY training centre.",
+      "Confirm rural household eligibility, age relaxation (if applicable) and available courses.",
+      "Complete counselling, document verification and enrolment through the authorised project agency."
+    ],
+    "apply_url": "https://www.kaushalbharat.gov.in/",
+    "submission_env": null,
+    "source_url": "https://www.kaushalbharat.gov.in/"
+  },
+  {
+    "id": "pmsby",
+    "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "sector": "Insurance & Social Security",
+    "level": "Central",
+    "free": false,
+    "fee": 20,
+    "summary": "One-year renewable accident insurance scheme for eligible savings-bank or post-office account holders aged 18 to 70. Premium and coverage should be reconfirmed with the bank and current official notice.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            70
+          ],
+          "label": "Applicant must be aged 18 to 70 years"
+        },
+        {
+          "field": "bank_account",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must hold an eligible savings bank or post-office account"
+        }
+      ],
+      "notes": [
+        "Enrolment requires consent for the prescribed premium auto-debit.",
+        "Coverage, claim conditions, premium and renewal terms are governed by the current scheme rules."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "bank_account",
+        "label": "Have an eligible savings bank or post-office account?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or accepted identity proof"
+      },
+      {
+        "id": "bank",
+        "name": "Savings bank / post-office account details"
+      },
+      {
+        "id": "nominee",
+        "name": "Nominee details"
+      }
+    ],
+    "steps": [
+      "Contact your participating bank or post office, or use its authorised digital banking channel.",
+      "Read the coverage and premium terms and provide enrolment and auto-debit consent.",
+      "Keep the acknowledgement and nominee details safely and check renewal status each year."
+    ],
+    "apply_url": "https://jansuraksha.gov.in/",
+    "submission_env": null,
+    "source_url": "https://jansuraksha.gov.in/"
+  },
+  {
+    "id": "atal-pension-yojana",
+    "name": "Atal Pension Yojana (APY)",
+    "sector": "Insurance & Social Security",
+    "level": "Central",
+    "free": false,
+    "fee": null,
+    "summary": "Government-backed pension scheme for eligible subscribers, with the pension option and contribution determined by joining age and selected pension amount.",
+    "eligibility": {
+      "rules": [
+        {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            40
+          ],
+          "label": "Applicant must be aged 18 to 40 years"
+        },
+        {
+          "field": "bank_account",
+          "op": "eq",
+          "value": "yes",
+          "label": "Applicant must have an eligible savings bank or post-office account"
+        },
+        {
+          "field": "income_tax_payer",
+          "op": "eq",
+          "value": "no",
+          "label": "Applicant must not be an income-tax payer under the applicable APY enrolment restriction"
+        }
+      ],
+      "notes": [
+        "New subscribers must not be income-tax payers under the applicable restriction effective from 1 October 2022.",
+        "Monthly contribution varies with joining age and selected guaranteed pension amount. Confirm the contribution chart and terms with the bank/post office before enrolment."
+      ]
+    },
+    "extra_fields": [
+      {
+        "name": "bank_account",
+        "label": "Have an eligible savings bank or post-office account?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      },
+      {
+        "name": "income_tax_payer",
+        "label": "Are you an income-tax payer?",
+        "type": "select",
+        "options": [
+          "yes",
+          "no"
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Aadhaar or accepted identity proof"
+      },
+      {
+        "id": "bank",
+        "name": "Savings bank / post-office account details"
+      },
+      {
+        "id": "mobile",
+        "name": "Mobile number linked to the account, if required"
+      },
+      {
+        "id": "nominee",
+        "name": "Nominee details"
+      }
+    ],
+    "steps": [
+      "Visit your bank or post office where you hold an eligible savings account.",
+      "Review the pension option and contribution amount based on your age.",
+      "Submit the APY registration and auto-debit mandate through the bank/post office and keep the acknowledgement."
+    ],
+    "apply_url": "https://financialservices.gov.in/atal-pension-yojana",
+    "submission_env": null,
+    "source_url": "https://financialservices.gov.in/atal-pension-yojana"
+  }
+]

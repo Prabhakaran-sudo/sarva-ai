@@ -83,4 +83,18 @@ $('#searchForm').onsubmit=async e=>{
 $('#closeDrawer').onclick=()=>$('#drawer').hidden=true;
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+async function checkAuth(){
+  try {
+    const d = await api('/api/me');
+    if (d.user) {
+      $('#userAuth').innerHTML = `<span class="user-info">Welcome, ${esc(d.user.name || d.user.email || 'User')}</span><button class="btn btn-sm" onclick="logout()">Logout</button>`;
+    }
+  } catch(e) {}
+}
+async function logout(){
+  await api('/api/logout', {method:'POST'});
+  window.location.reload();
+}
+checkAuth();
+
 (async()=>{loadSectors();showSchemes((await api('/api/schemes')).schemes)})();

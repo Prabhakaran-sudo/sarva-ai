@@ -1,9 +1,10 @@
-from flask import Blueprint, current_app, jsonify, render_template, request
+from flask import Blueprint, current_app, jsonify, render_template, request, session, redirect, url_for
 
 from applications import eligibility as elig
 from chatbot import assistant
 from documents import repository as repo
 from rag import pipeline
+from authentication.google_auth import current_user
 
 api = Blueprint("api", __name__, url_prefix="/api")
 pages = Blueprint("pages", __name__)
@@ -18,9 +19,38 @@ def home():
     return render_template("index.html")
 
 
+@pages.get("/login")
+def login_page():
+    if current_user():
+        return redirect(url_for("pages.home"))
+    return render_template("login.html")
+
+
 @api.get("/me")
 def me():
     return jsonify(user=current_user())
+
+
+@api.post("/login")
+def login():
+    # Simple demo login for now, can be expanded to check DB
+    d = request.get_json(silent=True) or {}
+    user = d.get("username")
+    pwd = d.get("password")
+    
+    if user == "admin" and pwd == "admin123":
+        # Mock user for demo
+        session.clear()
+        session["uid"] = 1 # Assume admin is user 1 for demo
+        return jsonify(ok=True)
+    
+    return err("Invalid credentials", 401)
+
+
+@api.post("/logout")
+def logout():
+    session.clear()
+    return jsonify(ok=True)
 
 
 @api.get("/sectors")

@@ -29,4 +29,11 @@ def init_db(app):
         if db:
             db.close()
     with app.app_context():
-        get_db().executescript(SCHEMA)
+        db = get_db()
+        db.executescript(SCHEMA)
+        # Seed default demo user if not exists
+        db.execute(
+            "INSERT OR IGNORE INTO users (id, google_sub, email, name, picture) VALUES (?, ?, ?, ?, ?)",
+            (1, "demo_user_sarva_1", "citizen@sarva.ai", "SARVA Citizen", "https://api.dicebear.com/7.x/avataaars/svg?seed=SARVA")
+        )
+        db.commit()
